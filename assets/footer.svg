@@ -1,0 +1,38 @@
+<svg width="100%" height="96" viewBox="0 0 1200 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developed by Nystic Shadow">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#22d3ee;#818cf8" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#a78bfa;#22d3ee" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="96" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="96" fill="url(#footBg)"/>
+    <rect x="-300" y="0" width="600" height="3" fill="url(#footLine)">
+      <animate attributeName="x" values="-300;900;-300" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="600" y="45" text-anchor="middle" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">
+      Developed by <tspan fill="url(#nameGrad)" font-weight="700">Nystic Shadow</tspan>
+    </text>
+    <text x="600" y="69" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      Manga API · MIT License · github.com/Nystic-Shadow
+    </text>
+    <rect x="0.75" y="0.75" width="1198.5" height="94.5" rx="11.5" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

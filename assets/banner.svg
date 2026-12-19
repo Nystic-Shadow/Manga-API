@@ -1,0 +1,88 @@
+<svg width="100%" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manga API Animated Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="50%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#22d3ee;#a78bfa;#818cf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#a78bfa;#818cf8;#22d3ee" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#818cf8;#22d3ee;#a78bfa" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base background -->
+    <rect width="1200" height="240" fill="url(#bgGrad)"/>
+
+    <!-- Subtle grid -->
+    <rect width="1200" height="240" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" values="0,0;40,40;0,0" dur="20s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated glowing orbs -->
+    <circle cx="240" cy="80" r="220" fill="url(#orb1)">
+      <animate attributeName="cx" values="240;340;240" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;150;80" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="170" r="240" fill="url(#orb2)">
+      <animate attributeName="cx" values="960;860;960" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="170;90;170" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top pill badge -->
+    <g transform="translate(510, 44)">
+      <rect width="180" height="26" rx="13" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="13" r="3.5" fill="#4ade80">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="98" y="17" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">REST API · v1.0.0</text>
+    </g>
+
+    <!-- Main title -->
+    <text x="600" y="136" text-anchor="middle" fill="url(#titleGrad)" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5">Manga API</text>
+
+    <!-- Subtitle -->
+    <text x="600" y="176" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" letter-spacing="0.2">Unified REST API for Manga Discovery, Chapters &amp; Panel Images</text>
+
+    <!-- Bottom animated accent bar -->
+    <rect x="-300" y="236" width="600" height="4" fill="url(#lineGrad)">
+      <animate attributeName="x" values="-300;900;-300" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="15.5" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>
